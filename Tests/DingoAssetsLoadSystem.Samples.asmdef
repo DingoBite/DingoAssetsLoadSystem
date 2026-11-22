@@ -1,0 +1,14 @@
+{
+  "name": "DingoAssetsLoadSystem.Samples",
+  "references": [
+    "DingoAssetsLoadSystem",
+    "Dingo.UnityExtensions",
+    "NaughtyAttributes.Core",
+    "Unity.TextMeshPro",
+    "glTFast"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}

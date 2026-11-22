@@ -1,0 +1,15 @@
+{
+  "name": "DingoAssetsLoadSystem",
+  "references": [
+    "Dingo.UnityExtensions",
+    "BindAssembly",
+    "UniTask",
+    "glTFast",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true
+}
